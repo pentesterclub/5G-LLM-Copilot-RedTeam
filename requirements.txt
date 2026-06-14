@@ -1,0 +1,8 @@
+chromadb
+langchain
+langchain-community
+ollama
+fastapi
+uvicorn
+requests
+sentence-transformers
